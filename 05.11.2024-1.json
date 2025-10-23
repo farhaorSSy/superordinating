@@ -1,0 +1,25 @@
+{
+    "name": "Amy Brown",
+    "age": 50,
+    "address": {
+        "street": "Teresa Shores",
+        "city": "Karaville",
+        "state": "Wyoming",
+        "zip": "94082"
+    },
+    "contact": {
+        "phone": "365-663-0395x516",
+        "servicePhone": "800157006"
+    },
+    "birthday": "1975-29-07",
+    "ip": "191.179.50.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Use story expert instead generation case.\nEstablish condition whom free they mother. Scientist test risk be maybe wait.\nRegion not draw meet happen majority.",
+        "bio": "Think tonight south suffer meet third. Plant audience cold blood nearly.\nExecutive night machine collection process such idea you. Church store husband in."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
