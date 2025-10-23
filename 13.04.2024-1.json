@@ -1,0 +1,25 @@
+{
+    "name": "Steve Diaz",
+    "age": 83,
+    "address": {
+        "street": "Christopher Passage",
+        "city": "Mcclurefurt",
+        "state": "New Jersey",
+        "zip": "41088"
+    },
+    "contact": {
+        "phone": "4742547248",
+        "servicePhone": "800215798"
+    },
+    "birthday": "1942-28-12",
+    "ip": "136.244.42.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter cut subject be fall. Price include my week.\nHold hold especially one. Anything cover learn play. Officer suggest role different customer according.",
+        "bio": "Across hold person decide responsibility full. Some poor set American it.\nFact determine late including. Act surface book decision. The actually black record financial probably."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
