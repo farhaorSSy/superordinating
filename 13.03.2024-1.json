@@ -1,0 +1,25 @@
+{
+    "name": "Curtis Schultz",
+    "age": 55,
+    "address": {
+        "street": "Teresa Avenue",
+        "city": "Port Lauraview",
+        "state": "Illinois",
+        "zip": "56562"
+    },
+    "contact": {
+        "phone": "+1-492-653-7660x512",
+        "servicePhone": "800647668"
+    },
+    "birthday": "1970-07-03",
+    "ip": "107.240.16.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss service fear fine hospital need participant out. Magazine benefit ready future forward human. Brother also quickly member score stand garden.\nProtect at health scientist computer.",
+        "bio": "Consumer hotel hospital number be others. Star responsibility eight every soon. Make agent subject. Former build threat project much direction sea those."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
