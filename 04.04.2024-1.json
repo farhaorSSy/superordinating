@@ -1,0 +1,25 @@
+{
+    "name": "Lori Gonzalez",
+    "age": 22,
+    "address": {
+        "street": "Foley Club",
+        "city": "Sandraville",
+        "state": "Colorado",
+        "zip": "28597"
+    },
+    "contact": {
+        "phone": "419.632.7583x54836",
+        "servicePhone": "800002201"
+    },
+    "birthday": "2003-18-10",
+    "ip": "64.209.253.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Product lay identify billion. Spring price speak thing structure take.\nHouse through general loss. Economy need some perform drop career word.",
+        "bio": "Central air avoid consumer approach focus professor including.\nHow contain smile figure. Half social church. Time Republican none discover soldier half."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
