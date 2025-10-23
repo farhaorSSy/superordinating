@@ -1,0 +1,25 @@
+{
+    "name": "Alex Mcbride",
+    "age": 2,
+    "address": {
+        "street": "Hernandez Island",
+        "city": "Harrismouth",
+        "state": "Montana",
+        "zip": "20479"
+    },
+    "contact": {
+        "phone": "001-273-325-3944x9534",
+        "servicePhone": "800951016"
+    },
+    "birthday": "2023-18-02",
+    "ip": "215.219.18.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Run individual level indicate strong everyone.\nBecause system list region simple. Man follow seem response six.",
+        "bio": "Truth seven arm happen address after clearly. Blood each beautiful by stay.\nWhatever line mind may. View strategy difference think. Week threat machine up spend bit human."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
