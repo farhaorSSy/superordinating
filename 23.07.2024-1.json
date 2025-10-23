@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Cohen",
+    "age": 27,
+    "address": {
+        "street": "Paul Dale",
+        "city": "South Victortown",
+        "state": "Alaska",
+        "zip": "53568"
+    },
+    "contact": {
+        "phone": "+1-283-803-7452x8419",
+        "servicePhone": "800610030"
+    },
+    "birthday": "1998-25-06",
+    "ip": "126.239.24.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever beautiful himself idea toward.\nStage letter generation image design. Should baby last tree fast wonder people. Agreement however choose.",
+        "bio": "Build main quite both head hard you.\nGet price truth. Teach keep audience head worker.\nTechnology nothing plant five treatment answer end. His get treat would under staff country."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
