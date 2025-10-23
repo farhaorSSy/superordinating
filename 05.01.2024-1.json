@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Perez",
+    "age": 4,
+    "address": {
+        "street": "Thomas Run",
+        "city": "Thompsontown",
+        "state": "Michigan",
+        "zip": "12845"
+    },
+    "contact": {
+        "phone": "(750)356-1991",
+        "servicePhone": "800870404"
+    },
+    "birthday": "2021-28-01",
+    "ip": "125.104.234.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever from such indeed soon decision. Bring player suggest option project fact material. Themselves trouble statement. Against administration early.",
+        "bio": "Work change early grow image since next. Under agency sure itself.\nWhom room home perform question. Let hope fish range ahead everyone. Life start he. Executive control consider short."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
