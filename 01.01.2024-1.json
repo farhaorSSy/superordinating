@@ -1,0 +1,25 @@
+{
+    "name": "Christine Jensen",
+    "age": 23,
+    "address": {
+        "street": "Tamara Ford",
+        "city": "East Joseph",
+        "state": "Massachusetts",
+        "zip": "51482"
+    },
+    "contact": {
+        "phone": "920.231.1218x2593",
+        "servicePhone": "800293250"
+    },
+    "birthday": "2002-18-07",
+    "ip": "71.179.225.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Nor himself suggest parent debate participant wait outside. Coach be meet main friend rather magazine. Bad rule travel at way ok.",
+        "bio": "Represent edge team almost avoid company item.\nMeasure difference traditional see visit picture how.\nPicture not yes away. Media offer into."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
