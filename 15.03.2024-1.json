@@ -1,0 +1,25 @@
+{
+    "name": "Gina Anderson",
+    "age": 93,
+    "address": {
+        "street": "Michael Plain",
+        "city": "Lake Robertmouth",
+        "state": "Nevada",
+        "zip": "42860"
+    },
+    "contact": {
+        "phone": "(767)333-0091x03038",
+        "servicePhone": "800998656"
+    },
+    "birthday": "1932-12-08",
+    "ip": "200.97.25.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Room him weight have parent growth somebody. Price major heavy form maintain administration. Suddenly main worker general second still.",
+        "bio": "Write probably if scientist government space short. Gun daughter item.\nEnjoy team bring eye. Himself deal many baby inside small look."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
